@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.18.8"
+  version: "0.18.9"
   build_number: 0
   python_min: "3.12"
 
@@ -12,19 +12,19 @@ recipe:
 source:
   - target_directory: jupytergis_core
     url: https://pypi.org/packages/source/j/jupytergis_core/jupytergis_core-${{ version }}.tar.gz
-    sha256: 247178799c47cdcf59aa291a62d1fd8d7e6b94b561661cb2171a2c1de2e98fe7
+    sha256: 158c2799c342d879329739e0483e3a4c49f88608cf798d3d65b2a61b730fa289
   - target_directory: jupytergis_lab
     url: https://pypi.org/packages/source/j/jupytergis_lab/jupytergis_lab-${{ version }}.tar.gz
-    sha256: 75d5443c09b53db4f507f786d8180159571938211fe875d26a59a33503506ed5
+    sha256: 4abbeb55a97d89253897d1e3a79c3d5af8c5df6ce1d834e58d678fc667b1359c
   - target_directory: jupytergis_qgis
     url: https://pypi.org/packages/source/j/jupytergis_qgis/jupytergis_qgis-${{ version }}.tar.gz
-    sha256: ae6c850ae1d045ea46d2999b3370bad2e82d0dc6d6d69d842ff942747aeb5a05
+    sha256: 823982018169689764bddf00b5d68de252bd863991f48698b7ada73321caa190
   - target_directory: jupytergis_lite
     url: https://pypi.org/packages/source/j/jupytergis_lite/jupytergis_lite-${{ version }}.tar.gz
-    sha256: 67faa0ca83a4f8941d8a324cbaa00009b32fadfaac37133325cd3b3ae8341dbc
+    sha256: 7133b4a658f6860a643a1141410fa90c8c2755bdc0c10c2a0ee3e74e1e3ef611
   - target_directory: jupytergis
     url: https://pypi.org/packages/source/j/jupytergis/jupytergis-${{ version }}.tar.gz
-    sha256: 31e4c67ac895470bc620e3fee94373c0a94cbcec3c231158857cfea203cc7803
+    sha256: f8261e9971b921f125862283f2d9f6002dc8a80ea9d4abe903e9842f622e9e90
 
 build:
   noarch: python
